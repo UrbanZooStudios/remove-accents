@@ -24,7 +24,7 @@
   "homepage": "https://github.com/UrbanZooStudios/remove-accents#readme",
   "description": "Remove accents from a string.",
   "devDependencies": {
-    "@vitest/coverage-v8": "3.1.2",
+    "@vitest/coverage-v8": "4.0.10",
     "typescript": "5.8.3",
     "vitest": "3.1.2"
   }
